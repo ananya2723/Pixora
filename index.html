@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pixora — Design in Figma, ship to production in minutes. The design-to-code platform built for modern teams." />
+  <title>Pixora — Design Without Limits</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+</head>
+<body>
+
+  <!-- ── CURSOR ── -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ── DRAWER OVERLAY ── -->
+  <div id="drawerOverlay" style="position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:498;opacity:0;pointer-events:none;transition:opacity 0.4s ease;backdrop-filter:blur(4px);"></div>
+
+  <!-- ── MOBILE DRAWER ── -->
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+    <a href="#features">Features</a>
+    <a href="#showcase">Showcase</a>
+    <a href="#integrations">Integrations</a>
+    <a href="#how">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a href="#" class="btn btn-primary btn-md js-cta-btn" style="margin-top:1rem;text-align:center;">Get started →</a>
+  </nav>
+
+  <!-- ── NAV ── -->
+  <header class="nav" role="banner">
+    <a href="#" class="nav-logo" aria-label="Pixora home">
+      Pixora<span class="nav-logo-star" aria-hidden="true">✦</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#features"     class="nav-link" data-section="features">Features</a>
+      <a href="#showcase"     class="nav-link" data-section="showcase">Showcase</a>
+      <a href="#integrations" class="nav-link" data-section="integrations">Integrations</a>
+      <a href="#how"          class="nav-link" data-section="how">How it works</a>
+      <a href="#pricing"      class="nav-link" data-section="pricing">Pricing</a>
+    </nav>
+
+    <a href="#" class="nav-cta js-cta-btn" aria-label="Get started with Pixora">Get started →</a>
+
+    <button class="nav-hamburger" id="navToggle" aria-label="Toggle mobile menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ════════════════════════════════════════ -->
+  <section class="hero" id="hero" aria-labelledby="hero-headline">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+    <div class="orb orb-3" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge badge-lime">
+          <span class="badge-dot" aria-hidden="true"></span>
+          Now with Figma Sync · v2.0
+        </span>
+      </div>
+
+      <h1 class="hero-headline" id="hero-headline">
+        Design <em class="text-lime">bold.</em><br>
+        Ship <span class="stroke-text">faster.</span>
+      </h1>
+
+      <p class="hero-sub">
+        Pixora bridges the gap between your Figma workspace and production-ready code — no manual export, no gaps, no friction.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#" class="btn btn-primary btn-lg js-cta-btn">
+          Start for free
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="#showcase" class="btn btn-outline btn-lg">See it in action ↓</a>
+      </div>
+
+      <!-- Social proof -->
+      <div class="hero-proof">
+        <div class="proof-avatars" aria-label="Team members">
+          <div class="proof-avatar" style="background:#c8ff3e;">A</div>
+          <div class="proof-avatar" style="background:#4af4ff;">M</div>
+          <div class="proof-avatar" style="background:#ff5c5c;">K</div>
+          <div class="proof-avatar" style="background:#8b5cf6;">J</div>
+          <div class="proof-avatar" style="background:#fbbf24;">R</div>
+        </div>
+        <span class="proof-text"><strong>5,000+</strong> teams already shipping</span>
+        <div class="proof-sep" aria-hidden="true"></div>
+        <div class="proof-rating">
+          <span class="proof-rating-stars" aria-label="5 stars">★★★★★</span>
+          <span>4.9 / 5.0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       TICKER
+  ════════════════════════════════════════ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <div class="ticker-item"><div class="ticker-sep"></div>Figma Plugin</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>Auto Layout Support</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>Real-time Sync</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>Component Export</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>Design Tokens</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>One-click Deploy</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>Team Collaboration</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>Version History</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>CSS Variables</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>React + Vue Export</div>
+      <!-- Duplicate for seamless loop -->
+      <div class="ticker-item"><div class="ticker-sep"></div>Figma Plugin</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>Auto Layout Support</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>Real-time Sync</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>Component Export</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>Design Tokens</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>One-click Deploy</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>Team Collaboration</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>Version History</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>CSS Variables</div>
+      <div class="ticker-item"><div class="ticker-sep"></div>React + Vue Export</div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       FEATURES
+  ════════════════════════════════════════ -->
+  <section class="section features-section" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="features-header reveal">
+        <div class="section-label">What we offer</div>
+        <h2 class="display-md" id="features-title">
+          Everything your team needs<br>to <em class="text-lime" style="font-style:normal">move fast</em>
+        </h2>
+      </div>
+
+      <div class="feat-grid">
+        <div class="feat-card reveal" data-tilt>
+          <div class="spotlight" aria-hidden="true"></div>
+          <div class="feat-icon-wrap" aria-hidden="true">⚡</div>
+          <h3 class="feat-title">Lightning Sync</h3>
+          <p class="feat-desc">Changes in Figma reflect instantly in your codebase. Zero manual export, zero copy-paste loops.</p>
+        </div>
+        <div class="feat-card reveal" data-tilt>
+          <div class="spotlight" aria-hidden="true"></div>
+          <div class="feat-icon-wrap" aria-hidden="true">🎨</div>
+          <h3 class="feat-title">Design Tokens</h3>
+          <p class="feat-desc">Your color scales, spacing, and typography become CSS custom properties — automatically and perfectly.</p>
+        </div>
+        <div class="feat-card reveal" data-tilt>
+          <div class="spotlight" aria-hidden="true"></div>
+          <div class="feat-icon-wrap" aria-hidden="true">🧩</div>
+          <h3 class="feat-title">Component Mapping</h3>
+          <p class="feat-desc">Figma components map 1-to-1 with React or Vue components. Props, variants, states — all preserved.</p>
+        </div>
+        <div class="feat-card reveal" data-tilt>
+          <div class="spotlight" aria-hidden="true"></div>
+          <div class="feat-icon-wrap" aria-hidden="true">🚀</div>
+          <h3 class="feat-title">One-click Deploy</h3>
+          <p class="feat-desc">Push to Vercel, Netlify, or any CDN directly from the Pixora dashboard without leaving your workflow.</p>
+        </div>
+        <div class="feat-card reveal" data-tilt>
+          <div class="spotlight" aria-hidden="true"></div>
+          <div class="feat-icon-wrap" aria-hidden="true">👥</div>
+          <h3 class="feat-title">Team Collaboration</h3>
+          <p class="feat-desc">Designers and devs share one workspace with live presence cursors, comments, and instant feedback.</p>
+        </div>
+        <div class="feat-card reveal" data-tilt>
+          <div class="spotlight" aria-hidden="true"></div>
+          <div class="feat-icon-wrap" aria-hidden="true">🔒</div>
+          <h3 class="feat-title">Version History</h3>
+          <p class="feat-desc">Every export is versioned and diffable. Roll back, compare branches, or restore at any point in time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SHOWCASE / DEMO
+  ════════════════════════════════════════ -->
+  <section class="section showcase-section" id="showcase" aria-labelledby="showcase-title">
+    <div class="container">
+      <div class="showcase-inner">
+
+        <!-- Left: copy -->
+        <div class="reveal">
+          <div class="section-label">Figma-native experience</div>
+          <h2 class="display-md" id="showcase-title">
+            Designed in <em class="text-coral" style="font-style:normal">Figma,</em><br>
+            shipped in minutes
+          </h2>
+          <p style="color:var(--muted);font-size:1.05rem;line-height:1.8;margin-top:1.4rem;">
+            Our plugin lives inside your Figma environment. Select frames, map components, export clean code — all without switching context. The workflow your team actually wants.
+          </p>
+
+          <div class="stats-grid reveal reveal-delay-2">
+            <div class="stat-card">
+              <div class="stat-num" data-count="12" data-suffix="k+" data-duration="1600">12k+</div>
+              <div class="stat-label">Figma files processed</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num" data-count="98" data-suffix="%" data-duration="1800">98%</div>
+              <div class="stat-label">Pixel accuracy rate</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num" data-count="4" data-suffix="×" data-duration="1200">4×</div>
+              <div class="stat-label">Faster handoff</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num" data-count="3" data-suffix="min" data-duration="1000">3min</div>
+              <div class="stat-label">Export to deploy</div>
+            </div>
+          </div>
+
+          <div style="margin-top:2.5rem;">
+            <a href="#" class="btn btn-coral btn-lg js-cta-btn">Try the plugin free</a>
+          </div>
+        </div>
+
+        <!-- Right: Demo window -->
+        <div class="reveal reveal-delay-2" style="position:relative;">
+          <!-- Floating annotation badges -->
+          <div class="demo-annotation" style="top:-1.5rem;right:-1rem;" aria-hidden="true">
+            ✦ Auto-synced
+          </div>
+          <div class="demo-annotation demo-annotation-2" style="bottom:-1.5rem;left:-1rem;" aria-hidden="true">
+            🚀 Deploy ready
+          </div>
+
+          <div class="demo-window" data-tilt="5" aria-label="Pixora Figma plugin demo">
+            <div class="demo-titlebar">
+              <div class="dm-dot" style="background:#ff5c5c;"></div>
+              <div class="dm-dot" style="background:#fbbf24;"></div>
+              <div class="dm-dot" style="background:#27c93f;"></div>
+              <span class="dm-title">Pixora Plugin — Figma</span>
+            </div>
+            <div class="demo-body">
+              <div class="demo-layer" tabindex="0" role="button" aria-label="Hero Section layer">
+                <div class="demo-bar" style="width:65%;background:linear-gradient(90deg,var(--lime),var(--sky));"></div>
+                <div class="demo-lines">
+                  <div class="demo-line" style="width:80%;"></div>
+                  <div class="demo-line" style="width:55%;"></div>
+                </div>
+              </div>
+              <div class="demo-layer" tabindex="0" role="button" aria-label="Navigation Bar layer">
+                <div class="demo-bar" style="width:45%;background:linear-gradient(90deg,var(--coral),var(--violet));"></div>
+                <div class="demo-lines">
+                  <div class="demo-line" style="width:70%;"></div>
+                  <div class="demo-line" style="width:90%;"></div>
+                  <div class="demo-line" style="width:40%;"></div>
+                </div>
+              </div>
+              <div class="demo-layer" tabindex="0" role="button" aria-label="Feature Grid layer">
+                <div class="demo-bar" style="width:85%;background:linear-gradient(90deg,var(--sky),var(--violet));"></div>
+                <div class="demo-lines">
+                  <div class="demo-line" style="width:60%;"></div>
+                  <div class="demo-line" style="width:75%;"></div>
+                </div>
+              </div>
+              <div class="demo-layer" tabindex="0" role="button" aria-label="CTA Section layer">
+                <div class="demo-bar" style="width:55%;background:linear-gradient(90deg,var(--violet),var(--lime));"></div>
+                <div class="demo-lines">
+                  <div class="demo-line" style="width:50%;"></div>
+                  <div class="demo-line" style="width:85%;"></div>
+                  <div class="demo-line" style="width:35%;"></div>
+                </div>
+              </div>
+              <!-- Status bar -->
+              <div style="background:rgba(200,255,62,0.06);border:1px solid rgba(200,255,62,0.15);border-radius:8px;padding:0.75rem 1rem;display:flex;align-items:center;justify-content:space-between;">
+                <span style="font-size:0.78rem;color:var(--lime);font-family:var(--font-display);font-weight:700;">
+                  <span id="typewriter">bold.</span><span class="typing-cursor" aria-hidden="true"></span>
+                </span>
+                <span style="font-size:0.72rem;color:var(--muted);">4 layers selected</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       LOGO MARQUEE (Integrations intro)
+  ════════════════════════════════════════ -->
+  <div style="background:#0c0c0c;padding:2.5rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <p style="text-align:center;font-size:0.78rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--dim);margin-bottom:1.5rem;">Trusted by teams at</p>
+    <div class="logo-marquee" aria-hidden="true">
+      <div class="logo-track">
+        <div class="logo-item"><div class="logo-dot"></div>Stripe</div>
+        <div class="logo-item"><div class="logo-dot"></div>Linear</div>
+        <div class="logo-item"><div class="logo-dot"></div>Vercel</div>
+        <div class="logo-item"><div class="logo-dot"></div>Notion</div>
+        <div class="logo-item"><div class="logo-dot"></div>Loom</div>
+        <div class="logo-item"><div class="logo-dot"></div>Figma</div>
+        <div class="logo-item"><div class="logo-dot"></div>Framer</div>
+        <div class="logo-item"><div class="logo-dot"></div>Planetscale</div>
+        <div class="logo-item"><div class="logo-dot"></div>Webflow</div>
+        <div class="logo-item"><div class="logo-dot"></div>Supabase</div>
+        <!-- Duplicate -->
+        <div class="logo-item"><div class="logo-dot"></div>Stripe</div>
+        <div class="logo-item"><div class="logo-dot"></div>Linear</div>
+        <div class="logo-item"><div class="logo-dot"></div>Vercel</div>
+        <div class="logo-item"><div class="logo-dot"></div>Notion</div>
+        <div class="logo-item"><div class="logo-dot"></div>Loom</div>
+        <div class="logo-item"><div class="logo-dot"></div>Figma</div>
+        <div class="logo-item"><div class="logo-dot"></div>Framer</div>
+        <div class="logo-item"><div class="logo-dot"></div>Planetscale</div>
+        <div class="logo-item"><div class="logo-dot"></div>Webflow</div>
+        <div class="logo-item"><div class="logo-dot"></div>Supabase</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       INTEGRATIONS
+  ════════════════════════════════════════ -->
+  <section class="section integrations-section" id="integrations" aria-labelledby="integrations-title">
+    <div class="container">
+      <div class="integrations-header reveal">
+        <div class="section-label">Integrations</div>
+        <h2 class="display-md" id="integrations-title">
+          Plug into your<br><em class="text-sky" style="font-style:normal">entire stack</em>
+        </h2>
+        <p style="color:var(--muted);margin-top:1rem;font-size:1.05rem;">Connect Pixora to every tool in your workflow.</p>
+      </div>
+
+      <div class="integrations-grid">
+        <div class="integration-card reveal" data-cursor-hover>
+          <span class="integration-icon">🎨</span>
+          <div class="integration-name">Figma</div>
+          <div class="integration-desc">Native plugin</div>
+        </div>
+        <div class="integration-card reveal reveal-delay-1" data-cursor-hover>
+          <span class="integration-icon">▲</span>
+          <div class="integration-name">Vercel</div>
+          <div class="integration-desc">1-click deploy</div>
+        </div>
+        <div class="integration-card reveal reveal-delay-2" data-cursor-hover>
+          <span class="integration-icon">⬡</span>
+          <div class="integration-name">Netlify</div>
+          <div class="integration-desc">Auto publish</div>
+        </div>
+        <div class="integration-card reveal reveal-delay-3" data-cursor-hover>
+          <span class="integration-icon">⚛</span>
+          <div class="integration-name">React</div>
+          <div class="integration-desc">Component export</div>
+        </div>
+        <div class="integration-card reveal" data-cursor-hover>
+          <span class="integration-icon">💚</span>
+          <div class="integration-name">Vue</div>
+          <div class="integration-desc">SFC generation</div>
+        </div>
+        <div class="integration-card reveal reveal-delay-1" data-cursor-hover>
+          <span class="integration-icon">🐙</span>
+          <div class="integration-name">GitHub</div>
+          <div class="integration-desc">Auto PR creation</div>
+        </div>
+        <div class="integration-card reveal reveal-delay-2" data-cursor-hover>
+          <span class="integration-icon">🔔</span>
+          <div class="integration-name">Slack</div>
+          <div class="integration-desc">Deploy alerts</div>
+        </div>
+        <div class="integration-card reveal reveal-delay-3" data-cursor-hover>
+          <span class="integration-icon">📦</span>
+          <div class="integration-name">Storybook</div>
+          <div class="integration-desc">Story autogen</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       HOW IT WORKS
+  ════════════════════════════════════════ -->
+  <section class="section how-section" id="how" aria-labelledby="how-title">
+    <div class="container">
+      <div style="text-align:center;max-width:560px;margin:0 auto 5rem;" class="reveal">
+        <div class="section-label">Process</div>
+        <h2 class="display-md" id="how-title">Four steps to shipped</h2>
+        <p style="color:var(--muted);margin-top:1rem;">From Figma frame to live URL — here's exactly how Pixora works.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <div class="step-num-wrap" aria-hidden="true">1</div>
+          <h3 class="step-title">Install Plugin</h3>
+          <p class="step-desc">Add Pixora to your Figma workspace from the plugin marketplace in one click.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-1">
+          <div class="step-num-wrap" aria-hidden="true">2</div>
+          <h3 class="step-title">Select & Map</h3>
+          <p class="step-desc">Choose any frame or component and map it to your existing codebase structure.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-2">
+          <div class="step-num-wrap" aria-hidden="true">3</div>
+          <h3 class="step-title">Export Clean Code</h3>
+          <p class="step-desc">Hit export. Review the pixel-perfect, production-ready React or Vue components.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-3">
+          <div class="step-num-wrap" aria-hidden="true">4</div>
+          <h3 class="step-title">Iterate Forever</h3>
+          <p class="step-desc">Change in Figma, re-sync in seconds. Your design and code stay perfectly aligned.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       TESTIMONIALS
+  ════════════════════════════════════════ -->
+  <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-title">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <div class="section-label">Testimonials</div>
+        <h2 class="display-md" id="testimonials-title">
+          Loved by <em class="text-violet" style="font-style:normal;color:#c4b5fd;">design teams</em>
+        </h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="testimonial-text">"Pixora has completely changed how our design team hands off work. We used to spend two days syncing Figma to code. Now it's a ten-minute job."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background:#c8ff3e;color:#0a0a0a;" aria-hidden="true">SK</div>
+            <div>
+              <div class="testimonial-name">Sarah Kim</div>
+              <div class="testimonial-role">Head of Design · Linear</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="testimonial-text">"The component mapping is genuinely magical. Our Figma variants map 1-to-1 with our React props. We've cut our design-to-dev pipeline by 60%."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background:#4af4ff;color:#0a0a0a;" aria-hidden="true">MR</div>
+            <div>
+              <div class="testimonial-name">Marcus Rivera</div>
+              <div class="testimonial-role">Staff Engineer · Vercel</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="testimonial-text">"I was skeptical, but the pixel accuracy is unreal. Our brand system stays consistent across every page without manual intervention. We're never going back."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background:#8b5cf6;color:#fff;" aria-hidden="true">JP</div>
+            <div>
+              <div class="testimonial-name">Jamie Park</div>
+              <div class="testimonial-role">Design Lead · Notion</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       PRICING
+  ════════════════════════════════════════ -->
+  <section class="section pricing-section" id="pricing" aria-labelledby="pricing-title">
+    <div class="container">
+      <div class="pricing-header reveal">
+        <div class="section-label">Pricing</div>
+        <h2 class="display-md" id="pricing-title">Simple, honest pricing</h2>
+        <p style="color:var(--muted);margin-top:1rem;">Start free. Scale when you're ready. No hidden fees.</p>
+
+        <div class="pricing-toggle" role="group" aria-label="Billing period">
+          <span class="pricing-toggle-label active" id="labelMonthly">Monthly</span>
+          <div class="toggle-switch" id="pricingToggle" role="switch" aria-checked="false" tabindex="0"></div>
+          <div class="toggle-knob" aria-hidden="true"></div>
+          <span class="pricing-toggle-label" id="labelAnnual">Annual</span>
+          <span class="save-badge">Save 30%</span>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- Starter -->
+        <div class="pricing-card reveal">
+          <div class="pricing-name text-muted">Starter</div>
+          <div class="pricing-price">
+            <sup>$</sup><span data-monthly="0" data-yearly="0">0</span>
+          </div>
+          <div class="pricing-period">Free forever · No card needed</div>
+          <div class="pricing-divider"></div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            3 active Figma files
+          </div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            50 exports / month
+          </div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            React + CSS export
+          </div>
+          <div class="pricing-feature" style="color:var(--dim);">
+            <div class="pricing-feature-check" style="opacity:0.3;">✕</div>
+            Team collaboration
+          </div>
+          <div class="pricing-feature" style="color:var(--dim);">
+            <div class="pricing-feature-check" style="opacity:0.3;">✕</div>
+            Version history
+          </div>
+          <div style="margin-top:2rem;">
+            <a href="#" class="btn btn-outline btn-md" style="width:100%;justify-content:center;" data-modal>Get started free</a>
+          </div>
+        </div>
+
+        <!-- Pro (featured) -->
+        <div class="pricing-card featured reveal reveal-delay-1">
+          <div class="pricing-popular-tag" aria-label="Most popular plan">Most Popular</div>
+          <div class="pricing-name">Pro</div>
+          <div class="pricing-price">
+            <sup>$</sup><span data-monthly="29" data-yearly="20">29</span>
+          </div>
+          <div class="pricing-period">per seat / month · billed monthly</div>
+          <div class="pricing-divider"></div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            Unlimited Figma files
+          </div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            Unlimited exports
+          </div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            React, Vue, Svelte export
+          </div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            Team collaboration
+          </div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            30-day version history
+          </div>
+          <div style="margin-top:2rem;">
+            <a href="#" class="btn btn-dark btn-md" style="width:100%;justify-content:center;" data-modal data-modal-title="Start Pro Trial">Start 14-day trial →</a>
+          </div>
+        </div>
+
+        <!-- Team -->
+        <div class="pricing-card reveal reveal-delay-2">
+          <div class="pricing-name text-muted">Team</div>
+          <div class="pricing-price">
+            <sup>$</sup><span data-monthly="79" data-yearly="55">79</span>
+          </div>
+          <div class="pricing-period">per seat / month · billed monthly</div>
+          <div class="pricing-divider"></div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            Everything in Pro
+          </div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            SSO / SAML
+          </div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            Advanced permissions
+          </div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            Unlimited version history
+          </div>
+          <div class="pricing-feature">
+            <div class="pricing-feature-check">✓</div>
+            Priority support + SLA
+          </div>
+          <div style="margin-top:2rem;">
+            <a href="#" class="btn btn-outline btn-md" style="width:100%;justify-content:center;" data-modal data-modal-title="Contact Sales">Contact sales →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FAQ
+  ════════════════════════════════════════ -->
+  <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="faq-inner">
+
+        <div class="reveal">
+          <div class="section-label">FAQ</div>
+          <h2 class="faq-side-title" id="faq-title">
+            Questions<br>answered.
+          </h2>
+          <p style="color:var(--muted);margin-top:1.25rem;font-size:0.9rem;line-height:1.7;">
+            Still wondering something? Reach us at<br>
+            <a href="mailto:hello@pixora.io" style="color:var(--lime);">hello@pixora.io</a>
+          </p>
+        </div>
+
+        <div class="reveal reveal-delay-2">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              How does Pixora handle complex Figma components?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" role="region">
+              <div class="faq-answer-inner">
+                Pixora analyzes the full component structure — variants, auto layout, boolean properties, and nested instances. It maps them to the equivalent framework primitives (React props, Vue slots, etc.) with full TypeScript typings generated automatically.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              What frameworks does the export support?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" role="region">
+              <div class="faq-answer-inner">
+                We currently support React (with hooks), Vue 3 (Composition API), Svelte, and plain HTML/CSS. Angular support is in beta. All exports include Tailwind CSS and vanilla CSS options.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Does Pixora require a Figma paid plan?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" role="region">
+              <div class="faq-answer-inner">
+                No — Pixora works with all Figma tiers including the free plan. You'll need Figma's plugin API access, which is available on all accounts. For team features like shared tokens, a Figma Professional or Organization plan is recommended.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              How accurate is the code output?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" role="region">
+              <div class="faq-answer-inner">
+                We maintain a 98% pixel accuracy rate across our benchmark suite of 10,000+ Figma frames. The remaining 2% typically involves edge cases like custom Figma effects that don't have direct CSS equivalents. Our team continuously improves accuracy with every release.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Can I use Pixora in an existing project?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" role="region">
+              <div class="faq-answer-inner">
+                Absolutely. Pixora integrates into existing codebases via our CLI or the dashboard import. You define where components should be placed, name conventions, and import styles — Pixora respects your project structure.
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CTA BAND
+  ════════════════════════════════════════ -->
+  <section class="cta-section" aria-labelledby="cta-title">
+    <div class="cta-bg-pattern" aria-hidden="true"></div>
+    <div class="cta-inner">
+      <h2 class="cta-title reveal" id="cta-title">
+        Ready to design<br>without limits?
+      </h2>
+      <p class="cta-sub reveal reveal-delay-1">Join 5,000+ teams shipping better products, faster.</p>
+      <div class="cta-actions reveal reveal-delay-2">
+        <a href="#" class="btn btn-dark btn-lg js-cta-btn">Start free today →</a>
+        <a href="#features" class="btn btn-md" style="background:rgba(13,13,13,0.12);color:var(--ink);border:1.5px solid rgba(13,13,13,0.15);">See all features</a>
+      </div>
+      <p class="cta-note reveal reveal-delay-3">No credit card required · Free plan forever · Cancel anytime</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo" aria-label="Pixora home">
+            Pixora<span aria-hidden="true">✦</span>
+          </a>
+          <p class="footer-tagline">
+            Built for designers who code and coders who design. Ship the best work of your life.
+          </p>
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" class="footer-social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="footer-social-link" aria-label="GitHub">⌥</a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="footer-social-link" aria-label="Discord">◈</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Product</div>
+          <div class="footer-links">
+            <a href="#features"  class="footer-link">Features</a>
+            <a href="#pricing"   class="footer-link">Pricing</a>
+            <a href="#"          class="footer-link">Changelog</a>
+            <a href="#"          class="footer-link">Roadmap</a>
+            <a href="#"          class="footer-link">Status</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Resources</div>
+          <div class="footer-links">
+            <a href="#" class="footer-link">Documentation</a>
+            <a href="#" class="footer-link">API Reference</a>
+            <a href="#" class="footer-link">Tutorials</a>
+            <a href="#" class="footer-link">Community</a>
+            <a href="#" class="footer-link">Blog</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Company</div>
+          <div class="footer-links">
+            <a href="#" class="footer-link">About</a>
+            <a href="#" class="footer-link">Careers <span style="background:var(--lime);color:var(--ink);font-size:0.65rem;font-weight:700;padding:0.1rem 0.4rem;border-radius:4px;margin-left:0.3rem;">3 open</span></a>
+            <a href="#" class="footer-link">Press Kit</a>
+            <a href="#" class="footer-link">Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 Pixora Inc. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#" class="footer-bottom-link">Privacy Policy</a>
+          <a href="#" class="footer-bottom-link">Terms of Service</a>
+          <a href="#" class="footer-bottom-link">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════
+       MODAL
+  ════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-hidden="true"></div>
+  <div class="modal" id="modal" aria-labelledby="modal-title-text">
+    <div class="modal-header">
+      <h3 class="modal-title" id="modal-title-text">Get early access</h3>
+      <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+    </div>
+    <div class="modal-body">
+      <!-- Injected dynamically by ui.js -->
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-outline btn-md" id="modalCancel" onclick="document.getElementById('modal').classList.remove('open');document.getElementById('modalBackdrop').classList.remove('open');document.body.style.overflow='';">
+        Cancel
+      </button>
+      <button class="btn btn-primary btn-md" id="modalConfirm">
+        Join waitlist →
+      </button>
+    </div>
+  </div>
+
+  <!-- ── SCRIPTS ── -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
